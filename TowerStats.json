@@ -1044,6 +1044,211 @@
             }
         ]
     },
+    "Clause Fredbear": {
+        "Type": "Cone AoE",
+        "Image": "rbxassetid://91739702084771",
+        "Rarity": "Nightmare",
+        "PlacePrice": 14500,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 11,
+                "Damage": 1000,
+                "Cooldown": 3
+            },
+            {
+                "Price": 19000,
+                "Range": 13,
+                "Damage": 1450,
+                "Cooldown": 2.5
+            },
+            {
+                "Price": 24350,
+                "Range": 13,
+                "Damage": 1900,
+                "Cooldown": 2
+            },
+            {
+                "Price": 31500,
+                "Range": 16,
+                "Damage": 2200,
+                "Cooldown": 1.75
+            }
+        ]
+    },
+    "Frost Survivor Foxy": {
+        "Type": "Pierce + Slow",
+        "Image": "rbxassetid://74153791265304",
+        "Rarity": "Secret",
+        "PlacePrice": 5750,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 345,
+                "Cooldown": 2.75
+            },
+            {
+                "Price": 9650,
+                "Range": 11,
+                "Damage": 410,
+                "Cooldown": 2.5
+            },
+            {
+                "Price": 14500,
+                "Range": 11,
+                "Damage": 495,
+                "Cooldown": 2
+            },
+            {
+                "Price": 18750,
+                "Range": 12,
+                "Damage": 615,
+                "Cooldown": 1.65
+            }
+        ]
+    },
+     "Holiday Helper Endo": {
+        "Type": "Single + Support",
+        "Image": "rbxassetid://17851638702",
+        "Rarity": "Epic",
+        "PlacePrice": 750,
+        "NoEnemyAttack": true,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 13,
+                "Damage": 35,
+                "Cooldown": 1,
+                "RangeBoost": 1.05
+            },
+            {
+                "Price": 1450,
+                "Range": 13,
+                "Damage": 50,
+                "Cooldown": 1,
+                "RangeBoost": 1.10
+            },
+            {
+                "Price": 2200,
+                "Range": 14,
+                "Damage": 65,
+                "Cooldown": 1,
+                "RangeBoost": 1.15
+            },
+            {
+                "Price": 2500,
+                "Range": 15,
+                "Damage": 90,
+                "Cooldown": 1,
+                "RangeBoost": 1.2
+            }
+        ]
+    },
+     "Hot Chocolate": {
+        "Type": "Support",
+        "Image": "rbxassetid://113690478242213",
+        "Rarity": "Mythic",
+        "PlacePrice": 1450,
+        "NoEnemyAttack": true,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 13,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.05
+            },
+            {
+                "Price": 2150,
+                "Range": 14,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.11
+            },
+            {
+                "Price": 2200,
+                "Range": 14,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.17
+            },
+            {
+                "Price": 2500,
+                "Range": 14,
+                "Damage": 0,
+                "Cooldown": 1,
+                "RangeBoost": 1.225
+            }
+        ]
+    },
+      "Plate Of Cookies": {
+        "Type": "Support",
+        "Image": "rbxassetid://121874174246866",
+        "Rarity": "Secret",
+        "PlacePrice": 1250,
+        "NoEnemyAttack": true,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 17,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.08
+            },
+            {
+                "Price": 2000,
+                "Range": 17,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.14
+            },
+            {
+                "Price": 2565,
+                "Range": 17,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.2
+            },
+            {
+                "Price": 3450,
+                "Range": 18,
+                "Damage": 0,
+                "Cooldown": 1,
+                "DamageBoost": 1.255
+            }
+        ]
+    },
     "Baker Toy Chica": {
         "Type": "Explosion",
         "Image": "rbxassetid://18161347460",
