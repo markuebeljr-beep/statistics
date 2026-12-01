@@ -817,8 +817,8 @@
         "Type": "AOE",
         "Image": "rbxassetid://17689695988",
         "Rarity": "Secret",
-        "PlacePrice": 500,
-        "Max": 5,
+        "PlacePrice": 675,
+        "Max": 3,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -828,26 +828,26 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 5,
+                "Damage": 15,
                 "Cooldown": 0.75
             },
             {
                 "Price": 800,
                 "Range": 18,
-                "Damage": 7,
-                "Cooldown": 0.75
+                "Damage": 18,
+                "Cooldown": 0.65
             },
             {
                 "Price": 1200,
                 "Range": 20,
-                "Damage": 10,
-                "Cooldown": 0.75
+                "Damage": 23,
+                "Cooldown": 0.5
             },
             {
                 "Price": 1600,
                 "Range": 20,
-                "Damage": 14,
-                "Cooldown": 0.75
+                "Damage": 28,
+                "Cooldown": 0.3
             }
         ]
     },
@@ -855,7 +855,7 @@
         "Type": "Single",
         "Image": "rbxassetid://17851205149",
         "Rarity": "Secret",
-        "PlacePrice": 500,
+        "PlacePrice": 600,
         "Offset": 0.55,
         "Max": 3,
         "hitboxOffset": {
@@ -867,26 +867,26 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 25,
+                "Damage": 45,
                 "Cooldown": 0.5
             },
             {
                 "Price": 800,
                 "Range": 18,
-                "Damage": 35,
+                "Damage": 60,
                 "Cooldown": 0.4
             },
             {
                 "Price": 1400,
                 "Range": 20,
-                "Damage": 40,
+                "Damage": 75,
                 "Cooldown": 0.3
             },
             {
                 "Price": 2000,
                 "Range": 20,
-                "Damage": 50,
-                "Cooldown": 0.3
+                "Damage": 100,
+                "Cooldown": 0.25
             }
         ]
     },
