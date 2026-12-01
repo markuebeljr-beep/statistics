@@ -1045,7 +1045,7 @@
         ]
     },
     "Clause Fredbear": {
-        "Type": "Cone AoE",
+        "Type": "Cone AoE 90",
         "Image": "rbxassetid://91739702084771",
         "Rarity": "Nightmare",
         "PlacePrice": 14500,
