@@ -1249,6 +1249,49 @@
             }
         ]
     },
+     },
+      "Krampus Bonnie": {
+        "Type": "Cone 90 + Bleed",
+        "Image": "rbxassetid://129787719470854",
+        "Rarity": "Secret",
+        "PlacePrice": 9650,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 13,
+                "Damage": 345,
+                "Cooldown": 3,
+                "BleedDamage": 15
+            },
+            {
+                "Price": 16500,
+                "Range": 14,
+                "Damage": 600,
+                "Cooldown": 2.75,
+                "BleedDamage": 20
+            },
+            {
+                "Price": 22350,
+                "Range": 14,
+                "Damage": 845,
+                "Cooldown": 2.35,
+                "BleedDamage": 25
+            },
+            {
+                "Price": 28950,
+                "Range": 15,
+                "Damage": 1545,
+                "Cooldown": 2.15,
+                "BleedDamage": 30
+            }
+        ]
+    },
     "Baker Toy Chica": {
         "Type": "Explosion",
         "Image": "rbxassetid://18161347460",
