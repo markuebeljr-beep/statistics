@@ -1273,7 +1273,7 @@
                 "Price": 16500,
                 "Range": 14,
                 "Damage": 600,
-                "Cooldown": 2.75
+                "Cooldown": 2.75,
                 "BleedDamage": 20
             },
             {
