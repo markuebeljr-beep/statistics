@@ -1267,24 +1267,28 @@
                 "Range": 13,
                 "Damage": 345,
                 "Cooldown": 3,
+                "BleedDamage": 15
             },
             {
                 "Price": 16500,
                 "Range": 14,
                 "Damage": 600,
                 "Cooldown": 2.75
+                "BleedDamage": 20
             },
             {
                 "Price": 22350,
                 "Range": 14,
                 "Damage": 845,
                 "Cooldown": 2.35,
+                "BleedDamage": 25
             },
             {
                 "Price": 28950,
                 "Range": 15,
                 "Damage": 1545,
                 "Cooldown": 2.15,
+                "BleedDamage": 30
             }
         ]
     },
