@@ -1264,30 +1264,30 @@
             {
                 "Price": 0,
                 "Range": 13,
-                "Damage": 345,
+                "Damage": 215,
                 "Cooldown": 3,
-                "BleedDamage": 15
+                "BleedDamage": 5
             },
             {
                 "Price": 16500,
                 "Range": 14,
-                "Damage": 600,
+                "Damage": 495,
                 "Cooldown": 2.75,
-                "BleedDamage": 20
+                "BleedDamage": 7
             },
             {
                 "Price": 22350,
                 "Range": 14,
-                "Damage": 845,
+                "Damage": 750,
                 "Cooldown": 2.35,
-                "BleedDamage": 25
+                "BleedDamage": 10
             },
             {
                 "Price": 28950,
                 "Range": 15,
-                "Damage": 1545,
+                "Damage": 1150,
                 "Cooldown": 2.15,
-                "BleedDamage": 30
+                "BleedDamage": 15
             }
         ]
     },
