@@ -1291,6 +1291,162 @@
             }
         ]
     },
+       "Present Boy": {
+        "Type": "Splash",
+        "Image": "rbxassetid://115645415246249",
+        "Rarity": "Epic",
+        "PlacePrice": 650,
+        "Max": 4,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 8,
+                "Damage": 100,
+                "Cooldown": 3
+            },
+            {
+                "Price": 2500,
+                "Range": 9,
+                "Damage": 165,
+                "Cooldown": 2.75
+            },
+            {
+                "Price": 4650,
+                "Range": 10,
+                "Damage": 235,
+                "Cooldown": 2.5
+            },
+            {
+                "Price": 8000,
+                "Range": 10,
+                "Damage": 400,
+                "Cooldown": 1.95
+            }
+        ]
+    },
+     "Frost Plushtrap": {
+        "Type": "Splash + Slow",
+        "Image": "rbxassetid://113083907136804",
+        "Rarity": "Mythic",
+        "PlacePrice": 3450,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 10,
+                "Damage": 365,
+                "Cooldown": 2.75
+            },
+            {
+                "Price": 7450,
+                "Range": 11,
+                "Damage": 435,
+                "Cooldown": 2.45
+            },
+            {
+                "Price": 11250,
+                "Range": 13,
+                "Damage": 500,
+                "Cooldown": 2.15
+            },
+            {
+                "Price": 15645,
+                "Range": 13,
+                "Damage": 675,
+                "Cooldown": 1.65
+            }
+        ]
+    },
+      "Winter Soldier Bonnie": {
+        "Type": "Pierce + Bleed",
+        "Image": "rbxassetid://75237661425494",
+        "Rarity": "Secret",
+        "PlacePrice": 8950,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 9,
+                "Damage": 350,
+                "Cooldown": 2,
+                "BleedDamage": 3
+            },
+            {
+                "Price": 14560,
+                "Range": 11,
+                "Damage": 530,
+                "Cooldown": 1.65,
+                "BleedDamage": 5
+            },
+            {
+                "Price": 19450,
+                "Range": 13,
+                "Damage": 695,
+                "Cooldown": 1.45,
+                "BleedDamage": 5
+            },
+            {
+                "Price": 24500,
+                "Range": 14,
+                "Damage": 825,
+                "Cooldown": 1.35,
+                "BleedDamage": 7
+            }
+        ]
+    },
+      "Arctic Glory Chica": {
+        "Type": "Double + Slow",
+        "Image": "rbxassetid://99686105938552",
+        "Rarity": "Nightmare",
+        "PlacePrice": 17500,
+        "Max": 1,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 13,
+                "Damage": 125,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 24500,
+                "Range": 15,
+                "Damage": 150,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 29950,
+                "Range": 16,
+                "Damage": 175,
+                "Cooldown": 0.25
+            },
+            {
+                "Price": 36750,
+                "Range": 17,
+                "Damage": 215,
+                "Cooldown": 0.25
+            }
+        ]
+    },
     "Baker Toy Chica": {
         "Type": "Explosion",
         "Image": "rbxassetid://18161347460",
