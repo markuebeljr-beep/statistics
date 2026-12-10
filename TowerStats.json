@@ -1447,6 +1447,44 @@
             }
         ]
     },
+      "Overcharged Withered Bonnie": {
+        "Type": "Double",
+        "Image": "rbxassetid://83226627414529",
+        "Rarity": "Secret",
+        "PlacePrice": 22500,
+        "Max": 2,
+        "hitboxOffset": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0
+        },
+        "Upgrades": [
+            {
+                "Price": 0,
+                "Range": 15,
+                "Damage": 27.5,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 28500,
+                "Range": 17,
+                "Damage": 32.5,
+                "Cooldown": 0.1
+            },
+            {
+                "Price": 33450,
+                "Range": 20,
+                "Damage": 43.5,
+                "Cooldown": 0.075
+            },
+            {
+                "Price": 41450,
+                "Range": 22,
+                "Damage": 55,
+                "Cooldown": 0.05
+            }
+        ]
+    },
     "Baker Toy Chica": {
         "Type": "Explosion",
         "Image": "rbxassetid://18161347460",
