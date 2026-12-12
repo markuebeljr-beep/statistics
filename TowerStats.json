@@ -984,25 +984,25 @@
                 "Price": 0,
                 "Range": 15,
                 "Damage": 100,
-                "Cooldown": 4
+                "Cooldown": 3.5
             },
             {
                 "Price": 500,
                 "Range": 18,
                 "Damage": 150,
-                "Cooldown": 3.8
+                "Cooldown": 3
             },
             {
                 "Price": 800,
                 "Range": 20,
                 "Damage": 200,
-                "Cooldown": 3.7
+                "Cooldown": 2.7
             },
             {
                 "Price": 1200,
                 "Range": 22,
                 "Damage": 250,
-                "Cooldown": 3.5
+                "Cooldown": 2.5
             }
         ]
     },
@@ -1138,28 +1138,28 @@
                 "Range": 13,
                 "Damage": 35,
                 "Cooldown": 1,
-                "RangeBoost": 1.05
+                "RangeBoost": 1.1
             },
             {
                 "Price": 1450,
                 "Range": 13,
                 "Damage": 50,
                 "Cooldown": 1,
-                "RangeBoost": 1.10
+                "RangeBoost": 1.2
             },
             {
                 "Price": 2200,
                 "Range": 14,
                 "Damage": 65,
                 "Cooldown": 1,
-                "RangeBoost": 1.15
+                "RangeBoost": 1.22
             },
             {
                 "Price": 2500,
                 "Range": 15,
                 "Damage": 90,
                 "Cooldown": 1,
-                "RangeBoost": 1.2
+                "RangeBoost": 1.25
             }
         ]
     },
@@ -1245,7 +1245,7 @@
                 "Range": 18,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.25
+                "DamageBoost": 1.27
             }
         ]
     },
