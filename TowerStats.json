@@ -1238,14 +1238,14 @@
                 "Range": 17,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.25
+                "DamageBoost": 1.22
             },
             {
                 "Price": 3450,
                 "Range": 18,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.3
+                "DamageBoost": 1.25
             }
         ]
     },
