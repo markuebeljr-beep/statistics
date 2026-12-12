@@ -15,7 +15,7 @@
             {
                 "Price": 0,
                 "Range": 10,
-                "Damage": 20,
+                "Damage": 25,
                 "Cooldown": 1
             },
             {
@@ -246,13 +246,13 @@
             {
                 "Price": 0,
                 "Range": 15,
-                "Damage": 14,
+                "Damage": 15,
                 "Cooldown": 0.05
             },
             {
                 "Price": 10000,
                 "Range": 15,
-                "Damage": 18,
+                "Damage": 20,
                 "Cooldown": 0.05
             },
             {
@@ -710,28 +710,28 @@
                 "Range": 15,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.06
+                "DamageBoost": 1.1
             },
             {
                 "Price": 1700,
                 "Range": 15,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.12
+                "DamageBoost": 1.15
             },
             {
                 "Price": 2200,
                 "Range": 15,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.18
+                "DamageBoost": 1.2
             },
             {
                 "Price": 2500,
                 "Range": 15,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.24
+                "DamageBoost": 1.25
             }
         ]
     },
@@ -943,7 +943,7 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 10,
+                "Range": 15,
                 "Damage": 15,
                 "Cooldown": 0.05
             },
@@ -1224,28 +1224,28 @@
                 "Range": 17,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.08
+                "DamageBoost": 1.1
             },
             {
                 "Price": 2000,
                 "Range": 17,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.14
+                "DamageBoost": 1.2
             },
             {
                 "Price": 2565,
                 "Range": 17,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.2
+                "DamageBoost": 1.25
             },
             {
                 "Price": 3450,
                 "Range": 18,
                 "Damage": 0,
                 "Cooldown": 1,
-                "DamageBoost": 1.255
+                "DamageBoost": 1.3
             }
         ]
     },
