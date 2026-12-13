@@ -756,19 +756,19 @@
             },
             {
                 "Price": 1200,
-                "Range": 18,
+                "Range": 15,
                 "Damage": 75,
                 "Cooldown": 0.5
             },
             {
                 "Price": 1600,
-                "Range": 22,
+                "Range": 18,
                 "Damage": 80,
                 "Cooldown": 0.5
             },
             {
                 "Price": 2200,
-                "Range": 25,
+                "Range": 20,
                 "Damage": 90,
                 "Cooldown": 0.5
             }
