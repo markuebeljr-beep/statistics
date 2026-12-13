@@ -505,7 +505,7 @@
         "Type": "AOE",
         "Image": "rbxassetid://17270065249",
         "Rarity": "Secret",
-        "PlacePrice": 15000,
+        "PlacePrice": 5000,
         "Max": 2,
         "hitboxOffset": {
             "X": 0,
@@ -515,27 +515,27 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 12,
-                "Damage": 10,
-                "Cooldown": 0.05
+                "Range": 25,
+                "Damage": 35,
+                "Cooldown": 0.15
             },
             {
-                "Price": 25000,
+                "Price": 5000,
                 "Range": 14,
-                "Damage": 12,
-                "Cooldown": 0.05
+                "Damage": 38,
+                "Cooldown": 0.15
             },
             {
-                "Price": 30000,
+                "Price": 8000,
                 "Range": 16,
-                "Damage": 15,
-                "Cooldown": 0.05
+                "Damage": 40,
+                "Cooldown": 0.15
             },
             {
-                "Price": 50000,
+                "Price": 10000,
                 "Range": 18,
-                "Damage": 18,
-                "Cooldown": 0.05
+                "Damage": 50,
+                "Cooldown": 0.15
             }
         ]
     },
@@ -616,11 +616,11 @@
         ]
     },
     "Puppet": {
-        "Type": "Pierce",
+        "Type": "Splash",
         "Image": "rbxassetid://17802016570",
         "Rarity": "Secret",
-        "PlacePrice": 10000,
-        "Max": 2,
+        "PlacePrice": 40000,
+        "Max": 1,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -630,27 +630,27 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 30,
-                "Damage": 500,
-                "Cooldown": 7
+                "Range": 50,
+                "Damage": 2500,
+                "Cooldown": 6
             },
             {
                 "Price": 15000,
-                "Range": 35,
-                "Damage": 600,
+                "Range": 55,
+                "Damage": 2600,
                 "Cooldown": 6
             },
             {
                 "Price": 20000,
-                "Range": 40,
-                "Damage": 700,
-                "Cooldown": 5.5
+                "Range": 60,
+                "Damage": 2700,
+                "Cooldown": 5
             },
             {
                 "Price": 25000,
-                "Range": 45,
-                "Damage": 800,
-                "Cooldown": 5
+                "Range": 65,
+                "Damage": 3000,
+                "Cooldown": 4.5
             }
         ]
     },
@@ -736,11 +736,11 @@
         ]
     },
     "Endo 02": {
-        "Type": "Single",
+        "Type": "Splash",
         "Image": "rbxassetid://17690383931",
         "Rarity": "Secret",
         "PlacePrice": 600,
-        "Max": 4,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -750,27 +750,27 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 15,
-                "Damage": 30,
-                "Cooldown": 0.3
+                "Range": 25,
+                "Damage": 60,
+                "Cooldown": 0.25
             },
             {
                 "Price": 1200,
-                "Range": 18,
-                "Damage": 35,
-                "Cooldown": 0.3
+                "Range": 28,
+                "Damage": 65,
+                "Cooldown": 0.25
             },
             {
                 "Price": 1600,
-                "Range": 22,
-                "Damage": 45,
-                "Cooldown": 0.3
+                "Range": 32,
+                "Damage": 75,
+                "Cooldown": 0.25
             },
             {
                 "Price": 2200,
-                "Range": 25,
-                "Damage": 60,
-                "Cooldown": 0.3
+                "Range": 35,
+                "Damage": 80,
+                "Cooldown": 0.25
             }
         ]
     },
@@ -1263,31 +1263,31 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 13,
+                "Range": 20,
                 "Damage": 215,
-                "Cooldown": 3,
-                "BleedDamage": 5
+                "Cooldown": 1.8,
+                "BleedDamage": 13
             },
             {
                 "Price": 16500,
-                "Range": 14,
+                "Range": 24,
                 "Damage": 495,
-                "Cooldown": 2.75,
-                "BleedDamage": 7
+                "Cooldown": 1.75,
+                "BleedDamage": 17
             },
             {
                 "Price": 22350,
-                "Range": 14,
+                "Range": 27,
                 "Damage": 750,
-                "Cooldown": 2.35,
-                "BleedDamage": 10
+                "Cooldown": 1.35,
+                "BleedDamage": 20
             },
             {
                 "Price": 28950,
-                "Range": 15,
-                "Damage": 1150,
-                "Cooldown": 2.15,
-                "BleedDamage": 15
+                "Range": 30,
+                "Damage": 850,
+                "Cooldown": 1.15,
+                "BleedDamage": 25
             }
         ]
     },
@@ -1295,8 +1295,8 @@
         "Type": "Splash",
         "Image": "rbxassetid://115645415246249",
         "Rarity": "Epic",
-        "PlacePrice": 650,
-        "Max": 4,
+        "PlacePrice": 500,
+        "Max": 2,
         "hitboxOffset": {
             "X": 0,
             "Y": 0,
@@ -1305,26 +1305,26 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 8,
-                "Damage": 100,
+                "Range": 14,
+                "Damage": 80,
                 "Cooldown": 3
             },
             {
                 "Price": 2500,
-                "Range": 9,
-                "Damage": 165,
+                "Range": 17,
+                "Damage": 125,
                 "Cooldown": 2.75
             },
             {
                 "Price": 4650,
-                "Range": 10,
-                "Damage": 235,
+                "Range": 20,
+                "Damage": 155,
                 "Cooldown": 2.5
             },
             {
                 "Price": 8000,
-                "Range": 10,
-                "Damage": 400,
+                "Range": 22,
+                "Damage": 200,
                 "Cooldown": 1.95
             }
         ]
@@ -1371,7 +1371,7 @@
         "Type": "Pierce + Bleed",
         "Image": "rbxassetid://75237661425494",
         "Rarity": "Secret",
-        "PlacePrice": 8950,
+        "PlacePrice": 8000,
         "Max": 2,
         "hitboxOffset": {
             "X": 0,
@@ -1381,31 +1381,31 @@
         "Upgrades": [
             {
                 "Price": 0,
-                "Range": 9,
-                "Damage": 350,
-                "Cooldown": 2,
-                "BleedDamage": 3
+                "Range": 20,
+                "Damage": 850,
+                "Cooldown": 3,
+                "BleedDamage": 13
             },
             {
                 "Price": 14560,
-                "Range": 11,
-                "Damage": 530,
-                "Cooldown": 1.65,
-                "BleedDamage": 5
+                "Range": 23,
+                "Damage": 1230,
+                "Cooldown": 3,
+                "BleedDamage": 15
             },
             {
                 "Price": 19450,
-                "Range": 13,
-                "Damage": 695,
-                "Cooldown": 1.45,
-                "BleedDamage": 5
+                "Range": 25,
+                "Damage": 1695,
+                "Cooldown": 2.5,
+                "BleedDamage": 15
             },
             {
                 "Price": 24500,
-                "Range": 14,
-                "Damage": 825,
-                "Cooldown": 1.35,
-                "BleedDamage": 7
+                "Range": 30,
+                "Damage": 2000,
+                "Cooldown": 2,
+                "BleedDamage": 20
             }
         ]
     },
