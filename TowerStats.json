@@ -736,7 +736,7 @@
         ]
     },
     "Endo 02": {
-        "Type": "Splash",
+        "Type": "Cone AoE 180",
         "Image": "rbxassetid://17690383931",
         "Rarity": "Secret",
         "PlacePrice": 600,
